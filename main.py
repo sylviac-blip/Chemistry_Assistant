@@ -8,7 +8,9 @@ set_site_information(
     description="Finds theoretical yield, limiting reactant, percent yield, heat per mole of product, and identifies whether reaction is exothermic or endothermicfrom a balanced chemical equation and starting masses.",
     sources="",
     planning=["plan.pdf", "design.pdf"],
-    links=[]
+    links=["https://docs.google.com/document/d/1nZrHv67bzTQBbD6XIiyl4JTxwQp9qmEzWJd7WsrwxKc/edit?tab=t.0#heading=h.1xxqmmg350hh",
+          "https://docs.google.com/document/d/1z-WDtnBG0jh7hpaJD_HC5E7aOOAVf_CDn7p8pG5q_ZI/edit?tab=t.0#heading=h.1xxqmmg350hh",
+          "https://docs.google.com/document/d/1xr5Qn5lfQNE2N30jNRo9jRVCtCGgkJKFR0QxMH0o4oA/edit?tab=t.0#heading=h.1xxqmmg350hh"]
 )
 hide_debug_information()
     

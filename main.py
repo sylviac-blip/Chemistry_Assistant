@@ -474,12 +474,19 @@ def reaction_page(state:State)->Page:
         to enter the reaction
     """
     return Page(state,[
-        Header("Please enter your balanced chemical equation:"),
+        Header("Enter Your balanced chemical equation:"),
         LineBreak(),
-        Text("Note: Make sure to put a space between each coefficient and the element or compound"),
-        Text("Example: 2 H2 + O2 -> 2 H2O"),
+        Text("Enter your balanced chemical equation in the textbox below."),
+        Text("Instructions:"),
+        Text("1. Put a space between each coefficient and chemical formula."),
+        Text("2. Use + to separate different reactants and products."),
+        Text("3. Use -> to separate the reactants from the products. Do not use =."),
         LineBreak(),
-        Text("If your reaction has multiple products, place the product you want to calculate the yield for first"),
+        Text("Correct Example: 2 H2 + O2 -> 2 H2O"),
+        Text("Incorrect Example: 2H2 + O2 = 2H2O"),
+        LineBreak(),
+        Text("If your reaction has multiple products, place the product you want to calculate the yield for FIRST."),
+        LineBreak(),
         TextBox("reaction_equation"),
         LineBreak(),
         Button("Continue","add_chemical")
@@ -605,6 +612,17 @@ def results_page(state:State)->Page:
         Text("Reaction Type: " + state.reaction_type),
         LineBreak(),
         Text("Heat per Mole of Product: " + str(state.heat_per_mole)+ "kJ/mol"),
+        LineBreak(),
+        Header("How Were These Results Calculated?"),
+        Text("Limiting Reactant: The reactant that gets used up first and determines how much product can be made."),
+        LineBreak(),
+        Text("Theoretical Yield: The maximum amount of product that can be produced in a reaction."),
+        LineBreak(),
+        Text("Percent Yield: The percentage of the theoretical yield that was actually produced."),
+        Text("Formula: (Actual Yield / Theoretical Yield) x 100"),
+        LineBreak(),
+        Text("Leftover Reactants: The amount of each reactant remaining after the reaction is complete."),
+        LineBreak(),
         Button("Start New Calculation","reset")
              ])
 #tests written below
@@ -662,6 +680,7 @@ assert_equal(test_state12.chemicals, [])
 assert_equal(test_state12.product_actual_mass, 0.0)
 
 start_server(State("",[],0.0,0.0,[],0.0,0.0,0.0,"",Chemical("",1,0.0,0.0,"product",0.0)))
+    
     
     
     
